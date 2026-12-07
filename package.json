@@ -1,0 +1,27 @@
+{
+  "name": "career-connect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Career guidance and job application management system",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "check": "node --check backend/server.js && node --check backend/controllers/authController.js && node --check backend/routes/auth.js && node --check backend/routes/data.js && node --check backend/middleware/auth.js && node --check backend/config/database.js && node --check backend/config/mysqlSessionStore.js && node --check backend/scripts/create-admin.js && node --check public/js/login.js && node --check public/js/dashboard.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "helmet": "^8.0.0",
+    "multer": "^2.5.0",
+    "mysql2": "^3.26.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  },
+  "allowScripts": {
+    "bcrypt@6.0.0": true
+  }
+}
