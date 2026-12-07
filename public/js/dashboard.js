@@ -8,7 +8,7 @@ const ROLE_LABELS = {
 };
 const ROLE_PAGES = {
   admin: [
-    ['overview', 'Overview', 'bi-grid-1x2'],
+    ['overview', 'Overview', 'bi-grid-1x2']
     ['users', 'User management', 'bi-people'],
     ['applicants', 'Applicants', 'bi-person-vcard'],
     ['companies', 'Companies', 'bi-buildings'],
